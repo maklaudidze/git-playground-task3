@@ -9,7 +9,7 @@ function main() {
     case "count": {
       const notes = store.all();
       const count = store.count(notes);
-      console.log(`Total ${count} notes so far`);
+      console.log(`You have ${count} notes`);
       break;
     }
     case "add": {
